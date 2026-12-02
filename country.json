@@ -1,0 +1,685 @@
+{
+  "name": "Uruguay",
+  "slug": "uruguay",
+  "iso2": "UY",
+  "accent": "#0038A8",
+  "capital": "Montevideo",
+  "officialName": "Oriental Republic of Uruguay",
+  "tagline": "Montevideo ministries under President Yamandú Orsi",
+  "population": "≈3.4 million",
+  "departmentsOnline": 11,
+  "languages": [
+    "Spanish"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Follows the Montevideo cabinet under President Yamandú Orsi",
+    "Names ASSE, ANEP and BPS",
+    "Routes by department and municipality"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "interior",
+    "foreign",
+    "defence"
+  ],
+  "nationalFocus": "ASSE health services, ANEP schools, and BPS social security.",
+  "geo": {
+    "levels": [
+      "Department",
+      "Municipality",
+      "Locality"
+    ],
+    "regions": [
+      {
+        "name": "Montevideo",
+        "districts": [
+          {
+            "name": "Municipio B",
+            "areas": [
+              "Ciudad Vieja",
+              "Centro"
+            ]
+          },
+          {
+            "name": "Municipio CH",
+            "areas": [
+              "Pocitos"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Canelones",
+        "districts": [
+          {
+            "name": "Ciudad de la Costa",
+            "areas": [
+              "Ciudad de la Costa"
+            ]
+          },
+          {
+            "name": "Las Piedras",
+            "areas": [
+              "Las Piedras"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Maldonado",
+        "districts": [
+          {
+            "name": "Maldonado",
+            "areas": [
+              "Maldonado",
+              "Punta del Este"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Salto",
+        "districts": [
+          {
+            "name": "Salto",
+            "areas": [
+              "Salto"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Paysandú",
+        "districts": [
+          {
+            "name": "Paysandú",
+            "areas": [
+              "Paysandú"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Colonia",
+        "districts": [
+          {
+            "name": "Colonia del Sacramento",
+            "areas": [
+              "Colonia del Sacramento"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rocha",
+        "districts": [
+          {
+            "name": "Rocha",
+            "areas": [
+              "Rocha"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rivera",
+        "districts": [
+          {
+            "name": "Rivera",
+            "areas": [
+              "Rivera"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president is head of state and government and appoints the cabinet, with a vice president who presides over the General Assembly.",
+  "executive": "Checked 2 December 2026: Yamandú Orsi is president of Uruguay, in office since 1 March 2025. The cabinet sits in Montevideo.",
+  "repoDescription": "Citizen desk for Uruguay following the Montevideo cabinet under President Yamandú Orsi, including public health, ANEP education and BPS. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.gub.uy/",
+    "https://www.gub.uy/ministerio-salud-publica/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Public Health",
+      "icon": "HeartPulse",
+      "description": "Public health regulates the system and works with ASSE, the state health-services administration.",
+      "services": [
+        {
+          "name": "ASSE clinic affiliation",
+          "description": "ASSE clinic affiliation is handled by Ministry of Public Health for a resident of Uruguay."
+        },
+        {
+          "name": "Health card",
+          "description": "Health card is handled by Ministry of Public Health for a resident of Uruguay."
+        },
+        {
+          "name": "Public-health notice",
+          "description": "Public-health notice is handled by Ministry of Public Health for a resident of Uruguay."
+        }
+      ],
+      "commonIssues": [
+        "ASSE clinic affiliation does not show the applicant in Uruguay",
+        "Health card was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Public Health record"
+      ],
+      "documentTips": [
+        "Start ASSE clinic affiliation only after the identity document matches the spelling held by Ministry of Public Health.",
+        "Keep the receipt for Health card; local counters in Uruguay ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File ASSE clinic affiliation",
+          "steps": [
+            {
+              "title": "Confirm ASSE clinic affiliation",
+              "body": "Check that Ministry of Public Health is the body that accepts ASSE clinic affiliation for a resident of Uruguay, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for ASSE clinic affiliation. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit ASSE clinic affiliation and save the reference number. Use it if you later ask about Public-health notice."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education and Culture",
+      "icon": "GraduationCap",
+      "description": "Education and culture set policy. ANEP runs public schools and the University of the Republic is autonomous.",
+      "services": [
+        {
+          "name": "ANEP school enrolment file",
+          "description": "ANEP school enrolment file is handled by Ministry of Education and Culture for a resident of Uruguay."
+        },
+        {
+          "name": "Culture grant",
+          "description": "Culture grant is handled by Ministry of Education and Culture for a resident of Uruguay."
+        },
+        {
+          "name": "School certificate",
+          "description": "School certificate is handled by Ministry of Education and Culture for a resident of Uruguay."
+        }
+      ],
+      "commonIssues": [
+        "ANEP school enrolment file does not show the applicant in Uruguay",
+        "Culture grant was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Education and Culture record"
+      ],
+      "documentTips": [
+        "Start ANEP school enrolment file only after the identity document matches the spelling held by Ministry of Education and Culture.",
+        "Keep the receipt for Culture grant; local counters in Uruguay ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File ANEP school enrolment file",
+          "steps": [
+            {
+              "title": "Confirm ANEP school enrolment file",
+              "body": "Check that Ministry of Education and Culture is the body that accepts ANEP school enrolment file for a resident of Uruguay, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for ANEP school enrolment file. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit ANEP school enrolment file and save the reference number. Use it if you later ask about School certificate."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Economy and Finance",
+      "icon": "Banknote",
+      "description": "Economy and finance cover the budget, the tax directorate DGI and customs. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "DGI tax filing",
+          "description": "DGI tax filing is handled by Ministry of Economy and Finance for a resident of Uruguay."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is handled by Ministry of Economy and Finance for a resident of Uruguay."
+        },
+        {
+          "name": "Treasury payment",
+          "description": "Treasury payment is handled by Ministry of Economy and Finance for a resident of Uruguay."
+        }
+      ],
+      "commonIssues": [
+        "DGI tax filing does not show the applicant in Uruguay",
+        "Customs declaration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Economy and Finance record"
+      ],
+      "documentTips": [
+        "Start DGI tax filing only after the identity document matches the spelling held by Ministry of Economy and Finance.",
+        "Keep the receipt for Customs declaration; local counters in Uruguay ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File DGI tax filing",
+          "steps": [
+            {
+              "title": "Confirm DGI tax filing",
+              "body": "Check that Ministry of Economy and Finance is the body that accepts DGI tax filing for a resident of Uruguay, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for DGI tax filing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit DGI tax filing and save the reference number. Use it if you later ask about Treasury payment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of the Interior",
+      "icon": "Shield",
+      "description": "The interior ministry covers the police and civil identification. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Identity card",
+          "description": "Identity card is handled by Ministry of the Interior for a resident of Uruguay."
+        },
+        {
+          "name": "Police report",
+          "description": "Police report is handled by Ministry of the Interior for a resident of Uruguay."
+        },
+        {
+          "name": "Civil identification extract",
+          "description": "Civil identification extract is handled by Ministry of the Interior for a resident of Uruguay."
+        }
+      ],
+      "commonIssues": [
+        "Identity card does not show the applicant in Uruguay",
+        "Police report was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of the Interior record"
+      ],
+      "documentTips": [
+        "Start Identity card only after the identity document matches the spelling held by Ministry of the Interior.",
+        "Keep the receipt for Police report; local counters in Uruguay ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Identity card",
+          "steps": [
+            {
+              "title": "Confirm Identity card",
+              "body": "Check that Ministry of the Interior is the body that accepts Identity card for a resident of Uruguay, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Identity card. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Identity card and save the reference number. Use it if you later ask about Civil identification extract."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Relations",
+      "icon": "Globe",
+      "description": "Foreign relations run missions and consular help. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Consular assistance",
+          "description": "Consular assistance is handled by Ministry of Foreign Relations for a resident of Uruguay."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is handled by Ministry of Foreign Relations for a resident of Uruguay."
+        },
+        {
+          "name": "Mission appointment",
+          "description": "Mission appointment is handled by Ministry of Foreign Relations for a resident of Uruguay."
+        }
+      ],
+      "commonIssues": [
+        "Consular assistance does not show the applicant in Uruguay",
+        "Document legalisation was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Foreign Relations record"
+      ],
+      "documentTips": [
+        "Start Consular assistance only after the identity document matches the spelling held by Ministry of Foreign Relations.",
+        "Keep the receipt for Document legalisation; local counters in Uruguay ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular assistance",
+          "steps": [
+            {
+              "title": "Confirm Consular assistance",
+              "body": "Check that Ministry of Foreign Relations is the body that accepts Consular assistance for a resident of Uruguay, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular assistance. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular assistance and save the reference number. Use it if you later ask about Mission appointment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defence",
+      "name": "Ministry of National Defence",
+      "icon": "Shield",
+      "description": "National defence directs the armed forces. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Service record",
+          "description": "Service record is handled by Ministry of National Defence for a resident of Uruguay."
+        },
+        {
+          "name": "Recruitment enquiry",
+          "description": "Recruitment enquiry is handled by Ministry of National Defence for a resident of Uruguay."
+        },
+        {
+          "name": "Defence land query",
+          "description": "Defence land query is handled by Ministry of National Defence for a resident of Uruguay."
+        }
+      ],
+      "commonIssues": [
+        "Service record does not show the applicant in Uruguay",
+        "Recruitment enquiry was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of National Defence record"
+      ],
+      "documentTips": [
+        "Start Service record only after the identity document matches the spelling held by Ministry of National Defence.",
+        "Keep the receipt for Recruitment enquiry; local counters in Uruguay ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Service record",
+          "steps": [
+            {
+              "title": "Confirm Service record",
+              "body": "Check that Ministry of National Defence is the body that accepts Service record for a resident of Uruguay, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Service record. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Service record and save the reference number. Use it if you later ask about Defence land query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "livestock",
+      "name": "Ministry of Livestock, Agriculture and Fisheries",
+      "icon": "Wheat",
+      "description": "Livestock, agriculture and fisheries are one ministry, central to Uruguay's exports.",
+      "services": [
+        {
+          "name": "Livestock movement guide",
+          "description": "Livestock movement guide is handled by Ministry of Livestock, Agriculture and Fisheries for a resident of Uruguay."
+        },
+        {
+          "name": "Farm register",
+          "description": "Farm register is handled by Ministry of Livestock, Agriculture and Fisheries for a resident of Uruguay."
+        },
+        {
+          "name": "Fishing licence",
+          "description": "Fishing licence is handled by Ministry of Livestock, Agriculture and Fisheries for a resident of Uruguay."
+        }
+      ],
+      "commonIssues": [
+        "Livestock movement guide does not show the applicant in Uruguay",
+        "Farm register was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Livestock, Agriculture and Fisheries record"
+      ],
+      "documentTips": [
+        "Start Livestock movement guide only after the identity document matches the spelling held by Ministry of Livestock, Agriculture and Fisheries.",
+        "Keep the receipt for Farm register; local counters in Uruguay ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Livestock movement guide",
+          "steps": [
+            {
+              "title": "Confirm Livestock movement guide",
+              "body": "Check that Ministry of Livestock, Agriculture and Fisheries is the body that accepts Livestock movement guide for a resident of Uruguay, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Livestock movement guide. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Livestock movement guide and save the reference number. Use it if you later ask about Fishing licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour",
+      "name": "Ministry of Labour and Social Security",
+      "icon": "Briefcase",
+      "description": "Labour and social security work with BPS, the social-security bank. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "BPS contribution record",
+          "description": "BPS contribution record is handled by Ministry of Labour and Social Security for a resident of Uruguay."
+        },
+        {
+          "name": "Labour complaint",
+          "description": "Labour complaint is handled by Ministry of Labour and Social Security for a resident of Uruguay."
+        },
+        {
+          "name": "Retirement file",
+          "description": "Retirement file is handled by Ministry of Labour and Social Security for a resident of Uruguay."
+        }
+      ],
+      "commonIssues": [
+        "BPS contribution record does not show the applicant in Uruguay",
+        "Labour complaint was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Labour and Social Security record"
+      ],
+      "documentTips": [
+        "Start BPS contribution record only after the identity document matches the spelling held by Ministry of Labour and Social Security.",
+        "Keep the receipt for Labour complaint; local counters in Uruguay ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File BPS contribution record",
+          "steps": [
+            {
+              "title": "Confirm BPS contribution record",
+              "body": "Check that Ministry of Labour and Social Security is the body that accepts BPS contribution record for a resident of Uruguay, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for BPS contribution record. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit BPS contribution record and save the reference number. Use it if you later ask about Retirement file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social",
+      "name": "Ministry of Social Development",
+      "icon": "HandHeart",
+      "description": "Social development covers social programmes and the ministry's territorial offices.",
+      "services": [
+        {
+          "name": "Social programme application",
+          "description": "Social programme application is handled by Ministry of Social Development for a resident of Uruguay."
+        },
+        {
+          "name": "Territorial office appointment",
+          "description": "Territorial office appointment is handled by Ministry of Social Development for a resident of Uruguay."
+        },
+        {
+          "name": "Family allowance pointer",
+          "description": "Family allowance pointer is handled by Ministry of Social Development for a resident of Uruguay."
+        }
+      ],
+      "commonIssues": [
+        "Social programme application does not show the applicant in Uruguay",
+        "Territorial office appointment was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Social Development record"
+      ],
+      "documentTips": [
+        "Start Social programme application only after the identity document matches the spelling held by Ministry of Social Development.",
+        "Keep the receipt for Territorial office appointment; local counters in Uruguay ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Social programme application",
+          "steps": [
+            {
+              "title": "Confirm Social programme application",
+              "body": "Check that Ministry of Social Development is the body that accepts Social programme application for a resident of Uruguay, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Social programme application. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Social programme application and save the reference number. Use it if you later ask about Family allowance pointer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "housing",
+      "name": "Ministry of Housing and Territorial Planning",
+      "icon": "Home",
+      "description": "Housing and territorial planning cover housing programmes and land-use plans. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Housing programme",
+          "description": "Housing programme is handled by Ministry of Housing and Territorial Planning for a resident of Uruguay."
+        },
+        {
+          "name": "Land-use plan",
+          "description": "Land-use plan is handled by Ministry of Housing and Territorial Planning for a resident of Uruguay."
+        },
+        {
+          "name": "Title query",
+          "description": "Title query is handled by Ministry of Housing and Territorial Planning for a resident of Uruguay."
+        }
+      ],
+      "commonIssues": [
+        "Housing programme does not show the applicant in Uruguay",
+        "Land-use plan was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Housing and Territorial Planning record"
+      ],
+      "documentTips": [
+        "Start Housing programme only after the identity document matches the spelling held by Ministry of Housing and Territorial Planning.",
+        "Keep the receipt for Land-use plan; local counters in Uruguay ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Housing programme",
+          "steps": [
+            {
+              "title": "Confirm Housing programme",
+              "body": "Check that Ministry of Housing and Territorial Planning is the body that accepts Housing programme for a resident of Uruguay, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Housing programme. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Housing programme and save the reference number. Use it if you later ask about Title query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "environment",
+      "name": "Ministry of Environment",
+      "icon": "Trees",
+      "description": "Environment covers environmental authorisations and protected areas. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Environmental authorisation",
+          "description": "Environmental authorisation is handled by Ministry of Environment for a resident of Uruguay."
+        },
+        {
+          "name": "Protected-area permit",
+          "description": "Protected-area permit is handled by Ministry of Environment for a resident of Uruguay."
+        },
+        {
+          "name": "Waste notice",
+          "description": "Waste notice is handled by Ministry of Environment for a resident of Uruguay."
+        }
+      ],
+      "commonIssues": [
+        "Environmental authorisation does not show the applicant in Uruguay",
+        "Protected-area permit was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Environment record"
+      ],
+      "documentTips": [
+        "Start Environmental authorisation only after the identity document matches the spelling held by Ministry of Environment.",
+        "Keep the receipt for Protected-area permit; local counters in Uruguay ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental authorisation",
+          "steps": [
+            {
+              "title": "Confirm Environmental authorisation",
+              "body": "Check that Ministry of Environment is the body that accepts Environmental authorisation for a resident of Uruguay, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Environmental authorisation. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Environmental authorisation and save the reference number. Use it if you later ask about Waste notice."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
